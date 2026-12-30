@@ -1,0 +1,4 @@
+doc_id,organisation,folder,doc_type,reporting_year,title,official_url,fetch_url,fetch_route,landing_page,format
+IND_WEF_FOJ_2016_EXSUM,World Economic Forum,INDUSTRY_REPORTS,International report (executive summary),2016,The Future of Jobs (2016) - Executive Summary,https://www3.weforum.org/docs/WEF_FOJ_Executive_Summary_Jobs.pdf,,direct,https://www.weforum.org,pdf
+IND_BST_KOMPETENZ_AUTO,Bertelsmann Stiftung,INDUSTRY_REPORTS,Foundation study,2024,Kompetenzentwicklung in der Automobilbranche,https://www.bertelsmann-stiftung.de/fileadmin/files/BiW/Kompetenzentwicklung_in_Automobilbranche.pdf,,direct,https://www.bertelsmann-stiftung.de,pdf
+IND_IFO_SD_2024_06,ifo Institut,INDUSTRY_REPORTS,Research article (ifo Schnelldienst),2024,ifo Schnelldienst 6/2024 - Fackler et al.: Arbeitsnachfrage in der Automobilindustrie,https://ifo.de/DocDL/sd-2024-06-fackler-etal-arbeitsnachfrage-automobilindustrie.pdf,,direct,https://www.ifo.de,pdf

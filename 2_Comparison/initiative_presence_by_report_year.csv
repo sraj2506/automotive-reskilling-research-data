@@ -1,0 +1,265 @@
+﻿company,initiative_or_term,report_year,mentions,documents,mentioned
+BMW Group,BMW Group Academy,2015,0,"BMW_AR_2015, BMW_SVR_2015",False
+BMW Group,BMW Group Academy,2016,0,"BMW_AR_2016, BMW_SVR_2016",False
+BMW Group,BMW Group Academy,2017,0,"BMW_AR_2017, BMW_SVR_2017",False
+BMW Group,BMW Group Academy,2018,0,"BMW_AR_2018, BMW_SVR_2018",False
+BMW Group,BMW Group Academy,2019,3,"BMW_AR_2019, BMW_SVR_2019",True
+BMW Group,BMW Group Academy,2020,1,BMW_GR_2020,True
+BMW Group,BMW Group Academy,2021,1,BMW_GR_2021,True
+BMW Group,BMW Group Academy,2022,1,BMW_GR_2022,True
+BMW Group,BMW Group Academy,2023,1,BMW_GR_2023,True
+BMW Group,BMW Group Academy,2024,2,BMW_GR_2024,True
+BMW Group,BMW Group Academy,2025,1,BMW_GR_2025,True
+BMW Group,Digital Boost,2015,0,"BMW_AR_2015, BMW_SVR_2015",False
+BMW Group,Digital Boost,2016,0,"BMW_AR_2016, BMW_SVR_2016",False
+BMW Group,Digital Boost,2017,0,"BMW_AR_2017, BMW_SVR_2017",False
+BMW Group,Digital Boost,2018,0,"BMW_AR_2018, BMW_SVR_2018",False
+BMW Group,Digital Boost,2019,0,"BMW_AR_2019, BMW_SVR_2019",False
+BMW Group,Digital Boost,2020,0,BMW_GR_2020,False
+BMW Group,Digital Boost,2021,0,BMW_GR_2021,False
+BMW Group,Digital Boost,2022,1,BMW_GR_2022,True
+BMW Group,Digital Boost,2023,2,BMW_GR_2023,True
+BMW Group,Digital Boost,2024,0,BMW_GR_2024,False
+BMW Group,Digital Boost,2025,0,BMW_GR_2025,False
+BMW Group,Industry 4.0,2015,0,"BMW_AR_2015, BMW_SVR_2015",False
+BMW Group,Industry 4.0,2016,3,"BMW_AR_2016, BMW_SVR_2016",True
+BMW Group,Industry 4.0,2017,1,"BMW_AR_2017, BMW_SVR_2017",True
+BMW Group,Industry 4.0,2018,1,"BMW_AR_2018, BMW_SVR_2018",True
+BMW Group,Industry 4.0,2019,2,"BMW_AR_2019, BMW_SVR_2019",True
+BMW Group,Industry 4.0,2020,1,BMW_GR_2020,True
+BMW Group,Industry 4.0,2021,0,BMW_GR_2021,False
+BMW Group,Industry 4.0,2022,0,BMW_GR_2022,False
+BMW Group,Industry 4.0,2023,0,BMW_GR_2023,False
+BMW Group,Industry 4.0,2024,0,BMW_GR_2024,False
+BMW Group,Industry 4.0,2025,0,BMW_GR_2025,False
+BMW Group,Just Transition,2015,0,"BMW_AR_2015, BMW_SVR_2015",False
+BMW Group,Just Transition,2016,0,"BMW_AR_2016, BMW_SVR_2016",False
+BMW Group,Just Transition,2017,0,"BMW_AR_2017, BMW_SVR_2017",False
+BMW Group,Just Transition,2018,0,"BMW_AR_2018, BMW_SVR_2018",False
+BMW Group,Just Transition,2019,0,"BMW_AR_2019, BMW_SVR_2019",False
+BMW Group,Just Transition,2020,0,BMW_GR_2020,False
+BMW Group,Just Transition,2021,0,BMW_GR_2021,False
+BMW Group,Just Transition,2022,0,BMW_GR_2022,False
+BMW Group,Just Transition,2023,1,BMW_GR_2023,True
+BMW Group,Just Transition,2024,11,BMW_GR_2024,True
+BMW Group,Just Transition,2025,14,BMW_GR_2025,True
+BMW Group,Today for Tomorrow,2015,3,"BMW_AR_2015, BMW_SVR_2015",True
+BMW Group,Today for Tomorrow,2016,2,"BMW_AR_2016, BMW_SVR_2016",True
+BMW Group,Today for Tomorrow,2017,9,"BMW_AR_2017, BMW_SVR_2017",True
+BMW Group,Today for Tomorrow,2018,3,"BMW_AR_2018, BMW_SVR_2018",True
+BMW Group,Today for Tomorrow,2019,3,"BMW_AR_2019, BMW_SVR_2019",True
+BMW Group,Today for Tomorrow,2020,0,BMW_GR_2020,False
+BMW Group,Today for Tomorrow,2021,0,BMW_GR_2021,False
+BMW Group,Today for Tomorrow,2022,0,BMW_GR_2022,False
+BMW Group,Today for Tomorrow,2023,0,BMW_GR_2023,False
+BMW Group,Today for Tomorrow,2024,0,BMW_GR_2024,False
+BMW Group,Today for Tomorrow,2025,0,BMW_GR_2025,False
+BMW Group,generative AI,2015,0,"BMW_AR_2015, BMW_SVR_2015",False
+BMW Group,generative AI,2016,0,"BMW_AR_2016, BMW_SVR_2016",False
+BMW Group,generative AI,2017,0,"BMW_AR_2017, BMW_SVR_2017",False
+BMW Group,generative AI,2018,0,"BMW_AR_2018, BMW_SVR_2018",False
+BMW Group,generative AI,2019,0,"BMW_AR_2019, BMW_SVR_2019",False
+BMW Group,generative AI,2020,0,BMW_GR_2020,False
+BMW Group,generative AI,2021,0,BMW_GR_2021,False
+BMW Group,generative AI,2022,0,BMW_GR_2022,False
+BMW Group,generative AI,2023,2,BMW_GR_2023,True
+BMW Group,generative AI,2024,9,BMW_GR_2024,True
+BMW Group,generative AI,2025,6,BMW_GR_2025,True
+BMW Group,iFACTORY,2015,0,"BMW_AR_2015, BMW_SVR_2015",False
+BMW Group,iFACTORY,2016,0,"BMW_AR_2016, BMW_SVR_2016",False
+BMW Group,iFACTORY,2017,0,"BMW_AR_2017, BMW_SVR_2017",False
+BMW Group,iFACTORY,2018,0,"BMW_AR_2018, BMW_SVR_2018",False
+BMW Group,iFACTORY,2019,0,"BMW_AR_2019, BMW_SVR_2019",False
+BMW Group,iFACTORY,2020,0,BMW_GR_2020,False
+BMW Group,iFACTORY,2021,0,BMW_GR_2021,False
+BMW Group,iFACTORY,2022,5,BMW_GR_2022,True
+BMW Group,iFACTORY,2023,3,BMW_GR_2023,True
+BMW Group,iFACTORY,2024,3,BMW_GR_2024,True
+BMW Group,iFACTORY,2025,4,BMW_GR_2025,True
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2015,2,"MB_AR_2015, MB_SR_2015",True
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2016,2,"MB_AR_2016, MB_SR_2016",True
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2017,5,"MB_AR_2017, MB_SR_2017",True
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2018,6,"MB_AR_2018, MB_SR_2018",True
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2019,12,"MB_AR_2019, MB_SR_2019",True
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2020,0,"MB_AR_2020, MB_SR_2020",False
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2021,0,"MB_AR_2021, MB_SR_2021",False
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2022,0,"MB_AR_2022, MB_SR_2022",False
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2023,0,"MB_AR_2023, MB_SR_2023",False
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2024,0,MB_AR_2024,False
+Mercedes-Benz Group (Daimler AG until 2021),Corporate Academy,2025,0,MB_AR_2025,False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2018,0,"MB_AR_2018, MB_SR_2018",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2019,0,"MB_AR_2019, MB_SR_2019",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2020,0,"MB_AR_2020, MB_SR_2020",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2021,0,"MB_AR_2021, MB_SR_2021",False
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2022,1,"MB_AR_2022, MB_SR_2022",True
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2023,5,"MB_AR_2023, MB_SR_2023",True
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2024,3,MB_AR_2024,True
+Mercedes-Benz Group (Daimler AG until 2021),D.SHIFT,2025,0,MB_AR_2025,False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2018,0,"MB_AR_2018, MB_SR_2018",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2019,0,"MB_AR_2019, MB_SR_2019",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2020,4,"MB_AR_2020, MB_SR_2020",True
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2021,2,"MB_AR_2021, MB_SR_2021",True
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2022,0,"MB_AR_2022, MB_SR_2022",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2023,0,"MB_AR_2023, MB_SR_2023",False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2024,0,MB_AR_2024,False
+Mercedes-Benz Group (Daimler AG until 2021),Digital Readiness,2025,0,MB_AR_2025,False
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2015,4,"MB_AR_2015, MB_SR_2015",True
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2016,4,"MB_AR_2016, MB_SR_2016",True
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2017,10,"MB_AR_2017, MB_SR_2017",True
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2018,12,"MB_AR_2018, MB_SR_2018",True
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2019,10,"MB_AR_2019, MB_SR_2019",True
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2020,0,"MB_AR_2020, MB_SR_2020",False
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2021,0,"MB_AR_2021, MB_SR_2021",False
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2022,0,"MB_AR_2022, MB_SR_2022",False
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2023,0,"MB_AR_2023, MB_SR_2023",False
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2024,0,MB_AR_2024,False
+Mercedes-Benz Group (Daimler AG until 2021),DigitalLife,2025,0,MB_AR_2025,False
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2018,16,"MB_AR_2018, MB_SR_2018",True
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2019,19,"MB_AR_2019, MB_SR_2019",True
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2020,17,"MB_AR_2020, MB_SR_2020",True
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2021,5,"MB_AR_2021, MB_SR_2021",True
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2022,2,"MB_AR_2022, MB_SR_2022",True
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2023,0,"MB_AR_2023, MB_SR_2023",False
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2024,0,MB_AR_2024,False
+Mercedes-Benz Group (Daimler AG until 2021),Factory 56,2025,0,MB_AR_2025,False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2018,0,"MB_AR_2018, MB_SR_2018",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2019,0,"MB_AR_2019, MB_SR_2019",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2020,0,"MB_AR_2020, MB_SR_2020",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2021,0,"MB_AR_2021, MB_SR_2021",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2022,0,"MB_AR_2022, MB_SR_2022",False
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2023,2,"MB_AR_2023, MB_SR_2023",True
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2024,2,MB_AR_2024,True
+Mercedes-Benz Group (Daimler AG until 2021),GenAI,2025,2,MB_AR_2025,True
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2018,0,"MB_AR_2018, MB_SR_2018",False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2019,0,"MB_AR_2019, MB_SR_2019",False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2020,0,"MB_AR_2020, MB_SR_2020",False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2021,1,"MB_AR_2021, MB_SR_2021",True
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2022,8,"MB_AR_2022, MB_SR_2022",True
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2023,1,"MB_AR_2023, MB_SR_2023",True
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2024,0,MB_AR_2024,False
+Mercedes-Benz Group (Daimler AG until 2021),Tech Academy,2025,0,MB_AR_2025,False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2018,0,"MB_AR_2018, MB_SR_2018",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2019,0,"MB_AR_2019, MB_SR_2019",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2020,0,"MB_AR_2020, MB_SR_2020",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2021,0,"MB_AR_2021, MB_SR_2021",False
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2022,8,"MB_AR_2022, MB_SR_2022",True
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2023,5,"MB_AR_2023, MB_SR_2023",True
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2024,1,MB_AR_2024,True
+Mercedes-Benz Group (Daimler AG until 2021),Turn2Learn,2025,1,MB_AR_2025,True
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2015,0,"MB_AR_2015, MB_SR_2015",False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2016,0,"MB_AR_2016, MB_SR_2016",False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2017,0,"MB_AR_2017, MB_SR_2017",False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2018,0,"MB_AR_2018, MB_SR_2018",False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2019,0,"MB_AR_2019, MB_SR_2019",False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2020,1,"MB_AR_2020, MB_SR_2020",True
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2021,6,"MB_AR_2021, MB_SR_2021",True
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2022,3,"MB_AR_2022, MB_SR_2022",True
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2023,0,"MB_AR_2023, MB_SR_2023",False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2024,0,MB_AR_2024,False
+Mercedes-Benz Group (Daimler AG until 2021),qualification offensive,2025,0,MB_AR_2025,False
+Volkswagen Group,Charter on Vocational Training,2015,0,VW_AR_2015,False
+Volkswagen Group,Charter on Vocational Training,2016,0,"VW_AR_2016, VW_SR_2016",False
+Volkswagen Group,Charter on Vocational Training,2017,0,"VW_AR_2017, VW_SR_2017",False
+Volkswagen Group,Charter on Vocational Training,2018,0,"VW_AR_2018, VW_SR_2018",False
+Volkswagen Group,Charter on Vocational Training,2019,0,"VW_AR_2019, VW_SR_2019",False
+Volkswagen Group,Charter on Vocational Training,2020,0,"VW_AR_2020, VW_SR_2020",False
+Volkswagen Group,Charter on Vocational Training,2021,0,"VW_AR_2021, VW_SR_2021",False
+Volkswagen Group,Charter on Vocational Training,2022,0,"VW_AR_2022, VW_SR_2022",False
+Volkswagen Group,Charter on Vocational Training,2023,2,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,Charter on Vocational Training,2024,2,VW_AR_2024,True
+Volkswagen Group,Charter on Vocational Training,2025,2,VW_AR_2025,True
+Volkswagen Group,Degreed,2015,0,VW_AR_2015,False
+Volkswagen Group,Degreed,2016,0,"VW_AR_2016, VW_SR_2016",False
+Volkswagen Group,Degreed,2017,0,"VW_AR_2017, VW_SR_2017",False
+Volkswagen Group,Degreed,2018,0,"VW_AR_2018, VW_SR_2018",False
+Volkswagen Group,Degreed,2019,0,"VW_AR_2019, VW_SR_2019",False
+Volkswagen Group,Degreed,2020,0,"VW_AR_2020, VW_SR_2020",False
+Volkswagen Group,Degreed,2021,0,"VW_AR_2021, VW_SR_2021",False
+Volkswagen Group,Degreed,2022,4,"VW_AR_2022, VW_SR_2022",True
+Volkswagen Group,Degreed,2023,5,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,Degreed,2024,3,VW_AR_2024,True
+Volkswagen Group,Degreed,2025,4,VW_AR_2025,True
+Volkswagen Group,Faculty 73,2015,0,VW_AR_2015,False
+Volkswagen Group,Faculty 73,2016,0,"VW_AR_2016, VW_SR_2016",False
+Volkswagen Group,Faculty 73,2017,0,"VW_AR_2017, VW_SR_2017",False
+Volkswagen Group,Faculty 73,2018,2,"VW_AR_2018, VW_SR_2018",True
+Volkswagen Group,Faculty 73,2019,3,"VW_AR_2019, VW_SR_2019",True
+Volkswagen Group,Faculty 73,2020,4,"VW_AR_2020, VW_SR_2020",True
+Volkswagen Group,Faculty 73,2021,3,"VW_AR_2021, VW_SR_2021",True
+Volkswagen Group,Faculty 73,2022,4,"VW_AR_2022, VW_SR_2022",True
+Volkswagen Group,Faculty 73,2023,4,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,Faculty 73,2024,0,VW_AR_2024,False
+Volkswagen Group,Faculty 73,2025,0,VW_AR_2025,False
+Volkswagen Group,Group People Strategy,2015,0,VW_AR_2015,False
+Volkswagen Group,Group People Strategy,2016,0,"VW_AR_2016, VW_SR_2016",False
+Volkswagen Group,Group People Strategy,2017,0,"VW_AR_2017, VW_SR_2017",False
+Volkswagen Group,Group People Strategy,2018,0,"VW_AR_2018, VW_SR_2018",False
+Volkswagen Group,Group People Strategy,2019,0,"VW_AR_2019, VW_SR_2019",False
+Volkswagen Group,Group People Strategy,2020,0,"VW_AR_2020, VW_SR_2020",False
+Volkswagen Group,Group People Strategy,2021,8,"VW_AR_2021, VW_SR_2021",True
+Volkswagen Group,Group People Strategy,2022,13,"VW_AR_2022, VW_SR_2022",True
+Volkswagen Group,Group People Strategy,2023,15,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,Group People Strategy,2024,14,VW_AR_2024,True
+Volkswagen Group,Group People Strategy,2025,15,VW_AR_2025,True
+Volkswagen Group,Pact for the Future,2015,0,VW_AR_2015,False
+Volkswagen Group,Pact for the Future,2016,6,"VW_AR_2016, VW_SR_2016",True
+Volkswagen Group,Pact for the Future,2017,1,"VW_AR_2017, VW_SR_2017",True
+Volkswagen Group,Pact for the Future,2018,0,"VW_AR_2018, VW_SR_2018",False
+Volkswagen Group,Pact for the Future,2019,0,"VW_AR_2019, VW_SR_2019",False
+Volkswagen Group,Pact for the Future,2020,0,"VW_AR_2020, VW_SR_2020",False
+Volkswagen Group,Pact for the Future,2021,0,"VW_AR_2021, VW_SR_2021",False
+Volkswagen Group,Pact for the Future,2022,0,"VW_AR_2022, VW_SR_2022",False
+Volkswagen Group,Pact for the Future,2023,0,"VW_AR_2023, VW_SR_2023",False
+Volkswagen Group,Pact for the Future,2024,0,VW_AR_2024,False
+Volkswagen Group,Pact for the Future,2025,0,VW_AR_2025,False
+Volkswagen Group,Volkswagen Group Academy,2015,3,VW_AR_2015,True
+Volkswagen Group,Volkswagen Group Academy,2016,7,"VW_AR_2016, VW_SR_2016",True
+Volkswagen Group,Volkswagen Group Academy,2017,7,"VW_AR_2017, VW_SR_2017",True
+Volkswagen Group,Volkswagen Group Academy,2018,6,"VW_AR_2018, VW_SR_2018",True
+Volkswagen Group,Volkswagen Group Academy,2019,5,"VW_AR_2019, VW_SR_2019",True
+Volkswagen Group,Volkswagen Group Academy,2020,3,"VW_AR_2020, VW_SR_2020",True
+Volkswagen Group,Volkswagen Group Academy,2021,4,"VW_AR_2021, VW_SR_2021",True
+Volkswagen Group,Volkswagen Group Academy,2022,4,"VW_AR_2022, VW_SR_2022",True
+Volkswagen Group,Volkswagen Group Academy,2023,5,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,Volkswagen Group Academy,2024,4,VW_AR_2024,True
+Volkswagen Group,Volkswagen Group Academy,2025,4,VW_AR_2025,True
+Volkswagen Group,generative AI,2015,0,VW_AR_2015,False
+Volkswagen Group,generative AI,2016,0,"VW_AR_2016, VW_SR_2016",False
+Volkswagen Group,generative AI,2017,0,"VW_AR_2017, VW_SR_2017",False
+Volkswagen Group,generative AI,2018,0,"VW_AR_2018, VW_SR_2018",False
+Volkswagen Group,generative AI,2019,0,"VW_AR_2019, VW_SR_2019",False
+Volkswagen Group,generative AI,2020,0,"VW_AR_2020, VW_SR_2020",False
+Volkswagen Group,generative AI,2021,0,"VW_AR_2021, VW_SR_2021",False
+Volkswagen Group,generative AI,2022,0,"VW_AR_2022, VW_SR_2022",False
+Volkswagen Group,generative AI,2023,3,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,generative AI,2024,2,VW_AR_2024,True
+Volkswagen Group,generative AI,2025,5,VW_AR_2025,True
+Volkswagen Group,strategic HR planning,2015,0,VW_AR_2015,False
+Volkswagen Group,strategic HR planning,2016,0,"VW_AR_2016, VW_SR_2016",False
+Volkswagen Group,strategic HR planning,2017,0,"VW_AR_2017, VW_SR_2017",False
+Volkswagen Group,strategic HR planning,2018,0,"VW_AR_2018, VW_SR_2018",False
+Volkswagen Group,strategic HR planning,2019,0,"VW_AR_2019, VW_SR_2019",False
+Volkswagen Group,strategic HR planning,2020,0,"VW_AR_2020, VW_SR_2020",False
+Volkswagen Group,strategic HR planning,2021,1,"VW_AR_2021, VW_SR_2021",True
+Volkswagen Group,strategic HR planning,2022,9,"VW_AR_2022, VW_SR_2022",True
+Volkswagen Group,strategic HR planning,2023,10,"VW_AR_2023, VW_SR_2023",True
+Volkswagen Group,strategic HR planning,2024,8,VW_AR_2024,True
+Volkswagen Group,strategic HR planning,2025,1,VW_AR_2025,True
